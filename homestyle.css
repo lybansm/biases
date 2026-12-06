@@ -21,8 +21,10 @@ h1 {
     text-align: center;
 }
 
-.video-container {
-    display: flex;
-    justify-content: center; 
-    align-items: center;   
+.container {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  height: 100vh;           /* Optional: makes container full screen height */
 }
+
