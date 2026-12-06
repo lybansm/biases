@@ -21,10 +21,11 @@ h1 {
     text-align: center;
 }
 
-.container {
+.button-group {
   display: flex;
-  justify-content: center; /* Centers horizontally */
-  align-items: center;     /* Centers vertically */
-  height: 100vh;           /* Optional: makes container full screen height */
+  flex-direction: column;  /* Stacks buttons vertically */
+  align-items: center;     /* Centers buttons horizontally */
+  gap: 12px;
 }
+
 
